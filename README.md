@@ -66,5 +66,3 @@ choose a function from 1-8:
 * Enter any number from **1 to 7** to enter a specific tool.
 * Type `'back'` during any numeric input prompt to return to the tool's choice menu.
 * Select **8** from the main menu to quit.
-
-```
